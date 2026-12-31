@@ -111,6 +111,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/Ayushmann001/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/Ayushmann001/leetcode/tree/master/0496-next-greater-element-i) |
 | [0575-distribute-candies](https://github.com/Ayushmann001/leetcode/tree/master/0575-distribute-candies) |
+| [0621-task-scheduler](https://github.com/Ayushmann001/leetcode/tree/master/0621-task-scheduler) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Ayushmann001/leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0697-degree-of-an-array](https://github.com/Ayushmann001/leetcode/tree/master/0697-degree-of-an-array) |
 | [0748-shortest-completing-word](https://github.com/Ayushmann001/leetcode/tree/master/0748-shortest-completing-word) |
@@ -190,6 +191,7 @@
 | [0414-third-maximum-number](https://github.com/Ayushmann001/leetcode/tree/master/0414-third-maximum-number) |
 | [0451-sort-characters-by-frequency](https://github.com/Ayushmann001/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0455-assign-cookies](https://github.com/Ayushmann001/leetcode/tree/master/0455-assign-cookies) |
+| [0621-task-scheduler](https://github.com/Ayushmann001/leetcode/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/Ayushmann001/leetcode/tree/master/0767-reorganize-string) |
 | [0973-k-closest-points-to-origin](https://github.com/Ayushmann001/leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/Ayushmann001/leetcode/tree/master/0977-squares-of-a-sorted-array) |
@@ -248,6 +250,7 @@
 | [0496-next-greater-element-i](https://github.com/Ayushmann001/leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Ayushmann001/leetcode/tree/master/0503-next-greater-element-ii) |
 | [0575-distribute-candies](https://github.com/Ayushmann001/leetcode/tree/master/0575-distribute-candies) |
+| [0621-task-scheduler](https://github.com/Ayushmann001/leetcode/tree/master/0621-task-scheduler) |
 | [0622-design-circular-queue](https://github.com/Ayushmann001/leetcode/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/Ayushmann001/leetcode/tree/master/0641-design-circular-deque) |
 | [0643-maximum-average-subarray-i](https://github.com/Ayushmann001/leetcode/tree/master/0643-maximum-average-subarray-i) |
@@ -486,6 +489,7 @@
 | [0169-majority-element](https://github.com/Ayushmann001/leetcode/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/Ayushmann001/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/Ayushmann001/leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [0621-task-scheduler](https://github.com/Ayushmann001/leetcode/tree/master/0621-task-scheduler) |
 | [0767-reorganize-string](https://github.com/Ayushmann001/leetcode/tree/master/0767-reorganize-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Ayushmann001/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Ayushmann001/leetcode/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
@@ -526,6 +530,7 @@
 | ------- |
 | [0134-gas-station](https://github.com/Ayushmann001/leetcode/tree/master/0134-gas-station) |
 | [0455-assign-cookies](https://github.com/Ayushmann001/leetcode/tree/master/0455-assign-cookies) |
+| [0621-task-scheduler](https://github.com/Ayushmann001/leetcode/tree/master/0621-task-scheduler) |
 | [0678-valid-parenthesis-string](https://github.com/Ayushmann001/leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0767-reorganize-string](https://github.com/Ayushmann001/leetcode/tree/master/0767-reorganize-string) |
 | [1382-balance-a-binary-search-tree](https://github.com/Ayushmann001/leetcode/tree/master/1382-balance-a-binary-search-tree) |
@@ -558,6 +563,7 @@
 | [0347-top-k-frequent-elements](https://github.com/Ayushmann001/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Ayushmann001/leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0451-sort-characters-by-frequency](https://github.com/Ayushmann001/leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [0621-task-scheduler](https://github.com/Ayushmann001/leetcode/tree/master/0621-task-scheduler) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Ayushmann001/leetcode/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0767-reorganize-string](https://github.com/Ayushmann001/leetcode/tree/master/0767-reorganize-string) |
 | [0973-k-closest-points-to-origin](https://github.com/Ayushmann001/leetcode/tree/master/0973-k-closest-points-to-origin) |
