@@ -905,4 +905,8 @@
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/Ayushmann001/leetcode/tree/master/0455-assign-cookies) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Ayushmann001/leetcode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
