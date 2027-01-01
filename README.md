@@ -383,6 +383,7 @@
 | [0035-search-insert-position](https://github.com/Ayushmann001/leetcode/tree/master/0035-search-insert-position) |
 | [0222-count-complete-tree-nodes](https://github.com/Ayushmann001/leetcode/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/Ayushmann001/leetcode/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Ayushmann001/leetcode/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/Ayushmann001/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Ayushmann001/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Ayushmann001/leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
@@ -915,4 +916,8 @@
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/Ayushmann001/leetcode/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Ayushmann001/leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
